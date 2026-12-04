@@ -36,6 +36,7 @@ The traps: running agent-generated code on the same host as the agent's credenti
 | Provider | Agent-native | OSS | Pricing | Notes |
 |---|---|---|---|---|
 | [Browserbase](https://www.browserbase.com) + [Stagehand](https://github.com/browserbase/stagehand) | Yes | Partial | Usage-based | Hosted Chromium with session recording, contexts, proxies and CAPTCHA handling; Stagehand is the open-source act/extract/observe framework; 1Password Agentic Autofill integration. |
+| [Cloudbrowser](https://cloudbrowser.tv/) | Yes | No | Plans with included browser-hours | Hosted Chrome with CDP and a live desktop. Browsers can be paused and resumed, and saved profiles can be forked. |
 | [Steel](https://steel.dev) | Yes | Yes | OSS + cloud | Open-source browser API with sessions, CDP access and self-hosting. |
 | [Hyperbrowser](https://hyperbrowser.ai) | Yes | No | Usage-based | Headless browser sessions plus scrape/crawl/extract endpoints and Browser Use integration. |
 | [Browser Use](https://browser-use.com) | Yes | Yes | OSS + cloud | Python library that lets an LLM drive Playwright; hosted cloud version with managed browsers. |
@@ -44,6 +45,12 @@ The traps: running agent-generated code on the same host as the agent's credenti
 | [Lightpanda](https://lightpanda.io) | Yes | Yes | OSS + cloud | Headless browser written from scratch for automation; lower memory than Chromium; CDP-compatible, partial web compatibility. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Yes | Yes | n/a | Microsoft's MCP server exposing Playwright to any MCP client; accessibility-tree based, no screenshots required. |
 | [Camoufox](https://camoufox.com) | Usable | Yes | n/a | Anti-detection Firefox build for Playwright; check the terms of the sites you point it at. |
+
+## Verify browser state before provisioning
+
+Test a client disconnect, a runtime stop and restore, and a profile copy separately. A disconnected client can return to a running tab. Starting a new session from a saved profile can restore cookies and site storage while the old page's JavaScript variables are lost. [Browserbase Contexts](https://docs.browserbase.com/platform/browser/core-features/contexts) reuse a context ID across sessions. [Cloudbrowser's lifecycle](https://cloudbrowser.tv/docs/browsers) requires an explicit resume after a pause and issues a separate browser ID for a fork.
+
+Use a test origin and a synthetic cookie or storage value before handing a browser to an agent. When making a copy, check that it inherits the intended values and that changes in the copy leave the source unchanged. Copies may inherit application credentials, so give a new agent only the profiles and connection links it needs.
 
 ## Resources
 
