@@ -7161,7 +7161,7 @@ msgstr ""
 #: docs/standards/discovery.md:48 docs/standards/security-and-governance.md:72
 #: docs/providers/index.md:64 docs/providers/email.md:42
 #: docs/providers/phone.md:40 docs/providers/domains.md:43
-#: docs/providers/compute-and-browsers.md:59 docs/providers/wallets.md:55
+#: docs/providers/compute-and-browsers.md:66 docs/providers/wallets.md:55
 #: docs/providers/payments-and-cards.md:45
 #: docs/providers/credentials-and-tool-auth.md:58
 #: docs/providers/memory-and-storage.md:50
@@ -7658,9 +7658,9 @@ msgstr "声誉？"
 #: docs/providers/compute-and-browsers.md:29
 #: docs/providers/compute-and-browsers.md:30
 #: docs/providers/compute-and-browsers.md:31
-#: docs/providers/compute-and-browsers.md:40
-#: docs/providers/compute-and-browsers.md:42
-#: docs/providers/compute-and-browsers.md:43 docs/providers/wallets.md:29
+#: docs/providers/compute-and-browsers.md:41
+#: docs/providers/compute-and-browsers.md:43
+#: docs/providers/compute-and-browsers.md:44 docs/providers/wallets.md:29
 #: docs/providers/wallets.md:31 docs/providers/wallets.md:33
 #: docs/providers/wallets.md:37 docs/providers/wallets.md:38
 #: docs/providers/payments-and-cards.md:20
@@ -8601,14 +8601,14 @@ msgstr "所有者设定预算内的智能体密钥"
 #: docs/providers/compute-and-browsers.md:29
 #: docs/providers/compute-and-browsers.md:32
 #: docs/providers/compute-and-browsers.md:38
-#: docs/providers/compute-and-browsers.md:39
 #: docs/providers/compute-and-browsers.md:40
 #: docs/providers/compute-and-browsers.md:41
 #: docs/providers/compute-and-browsers.md:42
 #: docs/providers/compute-and-browsers.md:43
 #: docs/providers/compute-and-browsers.md:44
 #: docs/providers/compute-and-browsers.md:45
-#: docs/providers/compute-and-browsers.md:46 docs/providers/wallets.md:28
+#: docs/providers/compute-and-browsers.md:46
+#: docs/providers/compute-and-browsers.md:47 docs/providers/wallets.md:28
 #: docs/providers/wallets.md:29 docs/providers/wallets.md:30
 #: docs/providers/wallets.md:31 docs/providers/wallets.md:32
 #: docs/providers/wallets.md:34 docs/providers/wallets.md:35
@@ -10069,9 +10069,9 @@ msgstr "[AgentMail](https://www.agentmail.to)"
 #: docs/providers/compute-and-browsers.md:29
 #: docs/providers/compute-and-browsers.md:30
 #: docs/providers/compute-and-browsers.md:38
-#: docs/providers/compute-and-browsers.md:40
-#: docs/providers/compute-and-browsers.md:42
-#: docs/providers/compute-and-browsers.md:43 docs/providers/wallets.md:31
+#: docs/providers/compute-and-browsers.md:41
+#: docs/providers/compute-and-browsers.md:43
+#: docs/providers/compute-and-browsers.md:44 docs/providers/wallets.md:31
 #: docs/providers/wallets.md:32 docs/providers/payments-and-cards.md:20
 #: docs/providers/payments-and-cards.md:21
 #: docs/providers/payments-and-cards.md:28
@@ -10114,7 +10114,7 @@ msgstr "[Resend](https://resend.com)"
 #: docs/providers/domains.md:27 docs/providers/domains.md:28
 #: docs/providers/compute-and-browsers.md:30
 #: docs/providers/compute-and-browsers.md:31
-#: docs/providers/compute-and-browsers.md:46 docs/providers/wallets.md:33
+#: docs/providers/compute-and-browsers.md:47 docs/providers/wallets.md:33
 #: docs/providers/wallets.md:34 docs/providers/wallets.md:36
 #: docs/providers/wallets.md:37 docs/providers/wallets.md:38
 #: docs/providers/wallets.md:39 docs/providers/payments-and-cards.md:21
@@ -10287,8 +10287,8 @@ msgstr "[Gmail API](https://developers.google.com/workspace/gmail/api)"
 #: docs/providers/email.md:26 docs/providers/email.md:28
 #: docs/providers/email.md:29 docs/providers/phone.md:27
 #: docs/providers/compute-and-browsers.md:32
-#: docs/providers/compute-and-browsers.md:45
-#: docs/providers/compute-and-browsers.md:46 docs/providers/wallets.md:34
+#: docs/providers/compute-and-browsers.md:46
+#: docs/providers/compute-and-browsers.md:47 docs/providers/wallets.md:34
 #: docs/providers/wallets.md:40 docs/providers/wallets.md:41
 #: docs/providers/credentials-and-tool-auth.md:45
 #: docs/providers/memory-and-storage.md:33
@@ -10322,9 +10322,9 @@ msgstr "[Stalwart](https://stalw.art)"
 
 #: docs/providers/email.md:27 docs/providers/compute-and-browsers.md:21
 #: docs/providers/compute-and-browsers.md:22
-#: docs/providers/compute-and-browsers.md:39
-#: docs/providers/compute-and-browsers.md:41
-#: docs/providers/compute-and-browsers.md:44 docs/providers/wallets.md:39
+#: docs/providers/compute-and-browsers.md:40
+#: docs/providers/compute-and-browsers.md:42
+#: docs/providers/compute-and-browsers.md:45 docs/providers/wallets.md:39
 #: docs/providers/credentials-and-tool-auth.md:31
 #: docs/providers/credentials-and-tool-auth.md:41
 #: docs/providers/credentials-and-tool-auth.md:42
@@ -10370,7 +10370,7 @@ msgid ""
 msgstr "带 REST API 的开发用邮件捕获工具；仅用于本地测试，不适用于生产环境。"
 
 #: docs/providers/email.md:31 docs/providers/phone.md:29
-#: docs/providers/domains.md:30 docs/providers/compute-and-browsers.md:48
+#: docs/providers/domains.md:30 docs/providers/compute-and-browsers.md:55
 #: docs/providers/wallets.md:43 docs/providers/payments-and-cards.md:34
 #: docs/providers/credentials-and-tool-auth.md:47
 #: docs/providers/memory-and-storage.md:39
@@ -11262,83 +11262,134 @@ msgstr ""
 "框架；集成 1Password Agentic Autofill。"
 
 #: docs/providers/compute-and-browsers.md:39
+msgid "[Cloudbrowser](https://cloudbrowser.tv/)"
+msgstr "[Cloudbrowser](https://cloudbrowser.tv/)"
+
+#: docs/providers/compute-and-browsers.md:39
+msgid "Plans with included browser-hours"
+msgstr "套餐含浏览器运行时长"
+
+#: docs/providers/compute-and-browsers.md:39
+msgid ""
+"Hosted Chrome with CDP and a live desktop. Browsers can be paused and "
+"resumed, and saved profiles can be forked."
+msgstr ""
+"托管 Chrome，提供 CDP 连接和实时桌面。浏览器支持暂停和恢复，"
+"已保存的资料可复制为独立副本。"
+
+#: docs/providers/compute-and-browsers.md:40
 msgid "[Steel](https://steel.dev)"
 msgstr "[Steel](https://steel.dev)"
 
-#: docs/providers/compute-and-browsers.md:39
+#: docs/providers/compute-and-browsers.md:40
 msgid "Open-source browser API with sessions, CDP access and self-hosting."
 msgstr "开源浏览器 API，支持会话、CDP 访问和自托管。"
 
-#: docs/providers/compute-and-browsers.md:40
+#: docs/providers/compute-and-browsers.md:41
 msgid "[Hyperbrowser](https://hyperbrowser.ai)"
 msgstr "[Hyperbrowser](https://hyperbrowser.ai)"
 
-#: docs/providers/compute-and-browsers.md:40
+#: docs/providers/compute-and-browsers.md:41
 msgid ""
 "Headless browser sessions plus scrape/crawl/extract endpoints and Browser "
 "Use integration."
 msgstr "无头浏览器会话，外加抓取/爬取/提取端点及 Browser Use 集成。"
 
-#: docs/providers/compute-and-browsers.md:41
+#: docs/providers/compute-and-browsers.md:42
 msgid "[Browser Use](https://browser-use.com)"
 msgstr "[Browser Use](https://browser-use.com)"
 
-#: docs/providers/compute-and-browsers.md:41
+#: docs/providers/compute-and-browsers.md:42
 msgid ""
 "Python library that lets an LLM drive Playwright; hosted cloud version with "
 "managed browsers."
 msgstr "让 LLM 驱动 Playwright 的 Python 库；提供带托管浏览器的云端版本。"
 
-#: docs/providers/compute-and-browsers.md:42
+#: docs/providers/compute-and-browsers.md:43
 msgid "[Kernel](https://www.onkernel.com)"
 msgstr "[Kernel](https://www.onkernel.com)"
 
-#: docs/providers/compute-and-browsers.md:42
+#: docs/providers/compute-and-browsers.md:43
 msgid ""
 "Browsers as infrastructure with persistence, replay and a CLI for agent "
 "deployments."
 msgstr "将浏览器作为基础设施，支持持久化、回放，并提供用于智能体部署的 CLI。"
 
-#: docs/providers/compute-and-browsers.md:43
+#: docs/providers/compute-and-browsers.md:44
 msgid "[Anchor Browser](https://anchorbrowser.io)"
 msgstr "[Anchor Browser](https://anchorbrowser.io)"
 
-#: docs/providers/compute-and-browsers.md:43
+#: docs/providers/compute-and-browsers.md:44
 msgid ""
 "Cloud browsers with authenticated-session persistence and proxy management."
 msgstr "云端浏览器，支持已认证会话持久化与代理服务器管理。"
 
-#: docs/providers/compute-and-browsers.md:44
+#: docs/providers/compute-and-browsers.md:45
 msgid "[Lightpanda](https://lightpanda.io)"
 msgstr "[Lightpanda](https://lightpanda.io)"
 
-#: docs/providers/compute-and-browsers.md:44
+#: docs/providers/compute-and-browsers.md:45
 msgid ""
 "Headless browser written from scratch for automation; lower memory than "
 "Chromium; CDP-compatible, partial web compatibility."
 msgstr "为自动化从零编写的无头浏览器；内存占用低于 Chromium；兼容 CDP，网页兼容性尚不完整。"
 
-#: docs/providers/compute-and-browsers.md:45
+#: docs/providers/compute-and-browsers.md:46
 msgid "[Playwright MCP](https://github.com/microsoft/playwright-mcp)"
 msgstr "[Playwright MCP](https://github.com/microsoft/playwright-mcp)"
 
-#: docs/providers/compute-and-browsers.md:45
+#: docs/providers/compute-and-browsers.md:46
 msgid ""
 "Microsoft's MCP server exposing Playwright to any MCP client; accessibility-"
 "tree based, no screenshots required."
 msgstr "Microsoft 的 MCP 服务器，将 Playwright 暴露给任何 MCP 客户端；基于无障碍树，无需截图。"
 
-#: docs/providers/compute-and-browsers.md:46
+#: docs/providers/compute-and-browsers.md:47
 msgid "[Camoufox](https://camoufox.com)"
 msgstr "[Camoufox](https://camoufox.com)"
 
-#: docs/providers/compute-and-browsers.md:46
+#: docs/providers/compute-and-browsers.md:47
 msgid ""
 "Anti-detection Firefox build for Playwright; check the terms of the sites "
 "you point it at."
 msgstr "面向 Playwright 的反检测 Firefox 构建版本；使用前请查阅目标网站的条款。"
 
-#: docs/providers/compute-and-browsers.md:50
+#: docs/providers/compute-and-browsers.md:49
+msgid "Verify browser state before provisioning"
+msgstr "配置前验证浏览器状态"
+
+#: docs/providers/compute-and-browsers.md:51
+msgid ""
+"Test a client disconnect, a runtime stop and restore, and a profile copy "
+"separately. A disconnected client can return to a running tab. Starting a "
+"new session from a saved profile can restore cookies and site storage while "
+"the old page's JavaScript variables are lost. [Browserbase Contexts](https://"
+"docs.browserbase.com/platform/browser/core-features/contexts) reuse a "
+"context ID across sessions. [Cloudbrowser's lifecycle](https://"
+"cloudbrowser.tv/docs/browsers) requires an explicit resume after a pause and "
+"issues a separate browser ID for a fork."
+msgstr ""
+"分别测试客户端断开、浏览器停止后恢复，以及复制已保存的浏览器资料。"
+"客户端断开后，可以重新连接仍在运行的标签页。从已保存的资料启动新会话，"
+"可以恢复 Cookie 和站点存储，原页面的 JavaScript 变量则会丢失。"
+"[Browserbase Contexts](https://docs.browserbase.com/platform/browser/core-features/contexts) "
+"允许多个会话复用同一个上下文 ID。"
+"[Cloudbrowser 的生命周期](https://cloudbrowser.tv/docs/browsers)"
+"要求显式恢复已暂停的浏览器，并为每个派生副本分配独立的浏览器 ID。"
+
+#: docs/providers/compute-and-browsers.md:53
+msgid ""
+"Use a test origin and a synthetic cookie or storage value before handing a "
+"browser to an agent. When making a copy, check that it inherits the intended "
+"values and that changes in the copy leave the source unchanged. Copies may "
+"inherit application credentials, so give a new agent only the profiles and "
+"connection links it needs."
+msgstr ""
+"把浏览器交给智能体前，先在测试站点写入合成 Cookie 或存储值。"
+"创建副本时，检查它是否继承了预期的值，并确认修改副本后源浏览器的值保持原样。"
+"副本可能继承应用凭据，因此只向新智能体提供它所需的浏览器资料和连接链接。"
+
+#: docs/providers/compute-and-browsers.md:57
 msgid ""
 "[E2B docs](https://docs.e2b.dev) · [E2B "
 "repository](https://github.com/e2b-dev/E2B) - Sandbox SDK and self-hosting."
@@ -11346,7 +11397,7 @@ msgstr ""
 "[E2B 文档](https://docs.e2b.dev) · [E2B 代码仓库](https://github.com/e2b-dev/E2B) "
 "- 沙箱 SDK 与自托管。"
 
-#: docs/providers/compute-and-browsers.md:51
+#: docs/providers/compute-and-browsers.md:58
 msgid ""
 "[Daytona docs](https://www.daytona.io/docs) · [Daytona "
 "repository](https://github.com/daytonaio/daytona) - Sandboxes, snapshots and"
@@ -11355,19 +11406,19 @@ msgstr ""
 "[Daytona 文档](https://www.daytona.io/docs) · [Daytona "
 "代码仓库](https://github.com/daytonaio/daytona) - 沙箱、快照与网络限制。"
 
-#: docs/providers/compute-and-browsers.md:52
+#: docs/providers/compute-and-browsers.md:59
 msgid ""
 "[Modal Sandboxes](https://modal.com/docs/guide/sandbox) - Creating and "
 "controlling sandboxes."
 msgstr "[Modal Sandboxes](https://modal.com/docs/guide/sandbox) - 创建与控制沙箱。"
 
-#: docs/providers/compute-and-browsers.md:53
+#: docs/providers/compute-and-browsers.md:60
 msgid ""
 "[Browserbase docs](https://docs.browserbase.com) - Sessions, contexts and "
 "Stagehand."
 msgstr "[Browserbase 文档](https://docs.browserbase.com) - 会话、上下文与 Stagehand。"
 
-#: docs/providers/compute-and-browsers.md:54
+#: docs/providers/compute-and-browsers.md:61
 msgid ""
 "[Steel docs](https://docs.steel.dev) · [steel-"
 "browser](https://github.com/steel-dev/steel-browser) - API and self-hosted "
@@ -11376,7 +11427,7 @@ msgstr ""
 "[Steel 文档](https://docs.steel.dev) · [steel-"
 "browser](https://github.com/steel-dev/steel-browser) - API 与自托管部署。"
 
-#: docs/providers/compute-and-browsers.md:55
+#: docs/providers/compute-and-browsers.md:62
 msgid ""
 "[Browser Use docs](https://docs.browser-use.com) · [browser-"
 "use](https://github.com/browser-use/browser-use) - Library and cloud."
@@ -11384,14 +11435,14 @@ msgstr ""
 "[Browser Use 文档](https://docs.browser-use.com) · [browser-"
 "use](https://github.com/browser-use/browser-use) - 库与云服务。"
 
-#: docs/providers/compute-and-browsers.md:56
+#: docs/providers/compute-and-browsers.md:63
 msgid ""
 "[Lightpanda browser](https://github.com/lightpanda-io/browser) - Source and "
 "compatibility status."
 msgstr ""
 "[Lightpanda browser](https://github.com/lightpanda-io/browser) - 源码与兼容性状态。"
 
-#: docs/providers/compute-and-browsers.md:57
+#: docs/providers/compute-and-browsers.md:64
 msgid ""
 "[Firecracker](https://firecracker-microvm.github.io/) - The microVM "
 "technology under most agent-native sandboxes."
@@ -11399,7 +11450,7 @@ msgstr ""
 "[Firecracker](https://firecracker-microvm.github.io/) - 大多数智能体原生沙箱底层采用的 "
 "microVM 技术。"
 
-#: docs/providers/compute-and-browsers.md:61
+#: docs/providers/compute-and-browsers.md:68
 msgid ""
 "[4. Compute](../stack/04-compute.md) - `spec.compute.runtime`, `isolation`, "
 "`browser`, `network`."
@@ -11407,25 +11458,25 @@ msgstr ""
 "[4. 计算资源](../stack/04-compute.md) - "
 "`spec.compute.runtime`、`isolation`、`browser`、`network`。"
 
-#: docs/providers/compute-and-browsers.md:62
+#: docs/providers/compute-and-browsers.md:69
 msgid ""
 "[3. Authentication](../stack/03-authentication.md) - Keep credentials "
 "outside the sandbox and inject per call."
 msgstr "[3. 身份验证](../stack/03-authentication.md) - 将凭证保存在沙箱之外，并按每次调用注入。"
 
-#: docs/providers/compute-and-browsers.md:63
+#: docs/providers/compute-and-browsers.md:70
 msgid ""
 "[10. Governance](../stack/10-governance.md) - Time and spend limits on "
 "sandbox lifetime."
 msgstr "[10. 治理](../stack/10-governance.md) - 对沙箱生命周期设置时间与支出限制。"
 
-#: docs/providers/compute-and-browsers.md:64
+#: docs/providers/compute-and-browsers.md:71
 msgid ""
 "[Credentials & Tool Auth](credentials-and-tool-auth.md) - Autofill and token"
 " brokers that keep secrets out of the browser context."
 msgstr "[凭证与工具认证](credentials-and-tool-auth.md) - 通过自动填充与令牌代理让机密远离浏览器上下文。"
 
-#: docs/providers/compute-and-browsers.md:65
+#: docs/providers/compute-and-browsers.md:72
 msgid ""
 "[Security & Governance standards](../standards/security-and-governance.md) -"
 " OWASP ASI05 unexpected code execution."
