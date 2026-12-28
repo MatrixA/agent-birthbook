@@ -17,6 +17,7 @@ The traps are consumer mailboxes and reputation. Gmail, Outlook and similar cons
 | Provider | Agent-native | OSS | Pricing | Notes |
 |---|---|---|---|---|
 | [AgentMail](https://www.agentmail.to) | Yes | No | Usage-based | Inboxes created per agent by API; SDK, webhooks and MCP server; built for programmatic signup flows. |
+| [GPYou](https://gpyou.ai/inboxes) | Yes | No | Reading and drafting included | Persistent inbox with REST and MCP access. By default, the agent drafts replies and the owner approves sending. |
 | [Resend](https://resend.com) | Usable | Partial | Free tier | Send API plus inbound webhooks; official MCP server; domain-level DKIM/SPF setup by API. |
 | [Postmark](https://postmarkapp.com) | Usable | No | Paid | Transactional send with inbound parse to webhook; strict sending-quality rules help deliverability. |
 | [Mailgun](https://www.mailgun.com) | Usable | No | Free tier | Routes match inbound mail to webhooks or forwarding; MCP server available. |

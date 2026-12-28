@@ -16294,3 +16294,15 @@ msgid ""
 "themselves in HTTP user agents and headers."
 msgstr ""
 "[AgentID.md](https://agentid.md/) - 关于智能体如何在 HTTP user agent 与请求头中标识自身的参考资料。"
+
+#: docs/providers/email.md:20
+msgid "[GPYou](https://gpyou.ai/inboxes)"
+msgstr "[GPYou](https://gpyou.ai/inboxes)"
+
+#: docs/providers/email.md:20
+msgid "Reading and drafting included"
+msgstr "包含邮件阅读和起草功能"
+
+#: docs/providers/email.md:20
+msgid "Persistent inbox with REST and MCP access. By default, the agent drafts replies and the owner approves sending."
+msgstr "支持通过 REST 和 MCP 访问的持久邮箱。默认情况下，智能体起草回复，由所有者批准发送。"
